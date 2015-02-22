@@ -31,7 +31,7 @@ BaseMarkdownWriter
 
 NotebookWriter
     append_markdown(source)
-    append_code(input, output=None)
+    append_code(input, output=None, image=None)
 
     contents
 
